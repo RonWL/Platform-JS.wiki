@@ -1,9 +1,9 @@
 In the main index file, there are the following lines:     
 `<script>`  
-`$(document).dispatchPlatform({`  
-`$platform : "DC",`  
-`$dimensions : [300, 250]`  
-`});`  
+    `$(document).dispatchPlatform({`  
+        `$platform : "DC",`  
+        `$dimensions : [300, 250]`  
+    `});`  
 `</script>`       
 	
 This is essentially the most important asset.  The options. for now consist of "DC"(DoubleClick), and "SK"(Sizmek).
