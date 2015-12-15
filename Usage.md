@@ -6,11 +6,11 @@ In the main index file, there are the following lines:
     `});`  
 `</script>`       
 	
-This is essentially the most important asset.  The options. for now consist of "DC"(DoubleClick), and "SK"(Sizmek).
-As other platforms are used and tested, there will be more additions.
+For now, there are two parameters, (more to come):
+    * "$platform" - Refers to the 3rd party ad server the units are being uploaded into. For now, these are coded to accept "DC" for DoubeClick, and "SK" for Sizmek/MediaMind
 
-Also note, that within the "scripts.js" file, the only function to begin any animation is that of the "init_animation", since it is 
-called from within the "platform.js" file.
+    * and "$dimensions" - This is the array that holds the width and height of the unit (no "px" necessary, as this parameter takes the numeric form - not string).  This will determine the border size as well as the click through dimensions.
 
-The "script.js" file's main purpose, is to handle animation, and/or any CUSTOM clicks, as the the clicktags are handled within the
-"platform.js" file as well. 
+Also note, that within the "scripts.js" file, the only function to begin any animation is that of the "init_animation", since it is called from within the "platform.js" file.
+
+The "script.js" file's main purpose, is to handle animation, and/or any CUSTOM events,(e.g. rollovers, etc.), as the the click tags are handled within the "platform.js" file as well. 
