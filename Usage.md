@@ -1,5 +1,5 @@
 In the main index file, there are the following lines:     
-`<script>`  
+    `<script>`  
     `$(document).dispatchPlatform({`  
         `$platform : "DC",`  
         `$dimensions : [300, 250]`  
