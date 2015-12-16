@@ -22,3 +22,8 @@ The Following Are Updates Made and will continue to be updated as more functiona
   > - Updates made to plugin defaults / parameters
       - Rich Media Functionality : **Pre-Alpha**
       - Standard Unit Functionality : **Stable**
+
+#####v1.4.1.2#####
+  > - Expansion Functionality Update - Expanded Panel Positioning Per Direction to Expand entered into Plugin parameters
+      - Rich Media Functionality : **Pre-Alpha**
+      - Standard Unit Functionality : **Stable**
