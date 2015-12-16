@@ -1,6 +1,6 @@
 In the main index file, there are the following lines:     
-`<script>`  
-	`$(document).dispatchPlatform({  
+`<script>  
+<$(document).dispatchPlatform({  
 		$platform:"DC",
 		$isRich: true,							
 		$loadPolitely: true,							
@@ -12,7 +12,7 @@ In the main index file, there are the following lines:
 		$expandImageOrText: "Expand",			
 		$collapseBtnSizePos: [0, 0, 0, 0],		
 		$expandBtnSizePos: [0, 0, 0, 0],		 
-	});`  
+});>`  
 `</script>`       
 	
 These Explanations are also commented within the code as well:
