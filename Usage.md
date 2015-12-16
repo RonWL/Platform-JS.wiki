@@ -18,30 +18,30 @@ In the main index file, there will be some variation of the following:
 ```
 These Explanations are also commented within the code as well:
 
-- **$platform  >>**  Refers to the 3rd party ad server the units are being uploaded into. For now, these are coded to accept "DC" for DoubeClick, and "SK" for Sizmek/MediaMind
+- **$platform** : _String_ : _{"DC" , "SK"}_  **>>**  Refers to the 3rd party ad server the units are being uploaded into. For now, these are coded to accept "DC" for DoubeClick, and "SK" for Sizmek/MediaMind
 
-- **$isRich  >>**  Determines whether or not the unit is that of Rich Media type.  If set to _false_, the plugin will bypass all steps necessary in setting up RM and assume standard unit type.
+- **$isRich** : _Boolean_ : _{true , false}_  **>>**  Determines whether or not the unit is that of Rich Media type.  If set to _false_, the plugin will bypass all steps necessary in setting up RM and assume standard unit type.
 
-- **$loadPolitely  >>**  Will this unit be taking the extra step of using a polite loader (YT Mastheads do not require this, but are within the RM family). **\*_NA if not RM Unit_***
+- **$loadPolitely** : _Boolean_ : _{true , false}_  **>>**  Will this unit be taking the extra step of using a polite loader (YT Mastheads do not require this, but are within the RM family). **\*_NA if not RM Unit_***
 
-- **$expandable  >>**  Does the unit expand - If set to _false_, the "**_$collapsedSize_**" parameter will determine the unit's dimensions
+- **$expandable** : _Boolean_ : _{true , false}_  **>>**  Does the unit expand - If set to _false_, the "**_$collapsedSize_**" parameter will determine the unit's dimensions
 
-- **$expandDirection  >>**  If the "**_$expandable_**" parameter is set to true, the direction in which the unit expands
+- **$expandDirection** : _String_ : _{"up" , "down" , "left" , "right"}_  **>>**  If the "**_$expandable_**" parameter is set to true, the direction in which the unit expands
 
-- **$collapsedSize  >>**  Size of the collapsed state (and if not Rich Media, unit itself)
+- **$collapsedSize** : _Array_ : _{[width , height]}_  **>>**  Size of the collapsed state (and if not Rich Media, unit itself)
 
-- **$expandedSize  >>**  Size of the expanded state of the Rich Media Unit
+- **$expandedSize** : _Array_ : _{[width , height]}_  **>>**  Size of the expanded state of the Rich Media Unit
 
-- **$collapseImageOrText  >>**  Consists of _either_ URL of the image _OR_ text conatined within the collapse button.  If left blank, the plugin will create an invisible div with default of "Collapse", located based on the values provided in **_$collapseBtnSizePos_**
+- **$collapseImageOrText** : _String_ : _{"Collapse" , "https://cdn1.iconfinder.com/data/icons/basic-shaded-ui/256/down-128.png"}_  **>>**  Consists of _either_ URL of the image _OR_ text conatined within the collapse button.  If left blank, the plugin will create an invisible div with default of "Collapse", located based on the values provided in **_$collapseBtnSizePos_**
 
-- **$expandImageOrText  >>**  Consists of _either_ URL of the image _OR_ text conatined within the expand button.  If left blank, the plugin will create an invisible div with default of "Expand", located based on the values provided in **_$expandBtnSizePos_**
+- **$expandImageOrText** : _String_ : _{"Expand" , "https://cdn1.iconfinder.com/data/icons/basic-shaded-ui/256/up-128.png"}_  **>>**  Consists of _either_ URL of the image _OR_ text conatined within the expand button.  If left blank, the plugin will create an invisible div with default of "Expand", located based on the values provided in **_$expandBtnSizePos_**
 
-- **$collapseBtnSizePos  >>**  Dimensions and Position of the collapse button.  If any values set to zero, the plugin will default to one of the following:
+- **$collapseBtnSizePos** : _Array_ : _{[width , height , x , y]}_  **>>**  Dimensions and Position of the collapse button.  If any values set to zero, the plugin will default to one of the following:
   - _width: 200px_
   - _height: 30px_
   - _position: lower right corner of the expand panel_
 
-- **$expandBtnSizePos  >>**  Dimensions and Position of the expand button.  If any values set to zero, the plugin will default to one of the following:
+- **$expandBtnSizePos** : _Array_ : _{[width , height , x , y]}_  **>>**  Dimensions and Position of the expand button.  If any values set to zero, the plugin will default to one of the following:
   - _width: 200px_
   - _height: 30px_
   - _position: lower right corner of the collapse panel_
