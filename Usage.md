@@ -1,12 +1,21 @@
 In the main index file, there are the following lines:     
-    `<script>`  
-    `$(document).dispatchPlatform({`  
-        `$platform : "DC",`  
-        `$dimensions : [300, 250]`  
-    `});`  
+`<script>`  
+	`$(document).dispatchPlatform({  
+		$platform:"DC",
+		$isRich: true,							
+		$loadPolitely: true,							
+		$expandable: true,						
+		$expandDirection: "down",				
+		$collapsedSize:	[300, 250],				
+		$expandedSize:	[550, 250],						
+		$collapseImageOrText: "Collapse",		
+		$expandImageOrText: "Expand",			
+		$collapseBtnSizePos: [0, 0, 0, 0],		
+		$expandBtnSizePos: [0, 0, 0, 0],		 
+	});`  
 `</script>`       
 	
-For now, there are two parameters, (more to come):
+These Explanations are also commented within the code as well:
 
     - "$platform" - Refers to the 3rd party ad server the units are being uploaded into. For now, these are coded to accept "DC" for DoubeClick, and "SK" for Sizmek/MediaMind
 
