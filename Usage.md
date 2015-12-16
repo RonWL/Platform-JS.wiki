@@ -28,7 +28,7 @@ These Explanations are also commented within the code as well:
 
 - **$expandDirection** : _String_ : _{"up" , "down" , "left" , "right"}_  **>>**  If the "**_$expandable_**" parameter is set to true, the direction in which the unit expands
 
-- **$collapsedSize** : _Array_ : _{[width , height]}_  **>>**  Size of the collapsed state (and if not Rich Media, unit itself)
+- **$collapsedSize** : _Array_ : _{[width , height]}_  **>>**  Size of the collapsed state (and if not _Expandable_ Rich Media, unit itself)
 
 - **$expandedSize** : _Array_ : _{[width , height]}_  **>>**  Size of the expanded state of the Rich Media Unit
 
