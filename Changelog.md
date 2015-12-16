@@ -4,7 +4,7 @@ The Following Are Updates Made and will continue to be updated as more functiona
   >Core Standard Display Unit Functionality Created
 
 #####v1.1#####
-  >Plugin now adds metadata into the the head tag based on parameters entered
+  >Plugin now adds metadata into the the head tag based on parameters entered  
   >Uniformity of "main-panel" added as container for all platforms and both Rich/Standard Units
 
 #####v1.2#####
@@ -14,7 +14,7 @@ The Following Are Updates Made and will continue to be updated as more functiona
   >Sizmek/MediaMind script loading functionality added
 
 #####v1.3.1#####
-  >Update of Plugin Version edited
+  >Update of Plugin Version edited  
   >Sizmek Requires Additional scripts for Rich Media (Updated)
 
 #####v1.4.1#####
