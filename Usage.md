@@ -22,7 +22,7 @@ These Explanations are also commented within the code as well:
 
 - **$isRich** : _Boolean_ : _{true , false}_  **>>**  Determines whether or not the unit is that of Rich Media type.  If set to _false_, the plugin will bypass all steps necessary in setting up RM and assume standard unit type.
 
-- **$loadPolitely** : _Boolean_ : _{true , false}_  **>>**  Will this unit be taking the extra step of using a polite loader (YT Mastheads do not require this, but are within the RM family). As of yet, this is a DC specific parameter. **\*_NA if not RM Unit_***
+- **$loadPolitely** : _Boolean_ : _{true , false}_  **>>**  Will this unit be taking the extra step of using a polite loader, along with a visibility handler - determines whether or not the ad is viewable.  YT Mastheads do not require this, but are within the RM family). As of now, this is a DC specific parameter. **\*_NA if not RM Unit_***
 
 - **$expandable** : _Boolean_ : _{true , false}_  **>>**  Does the unit expand - If set to _false_, the "**_$collapsedSize_**" parameter will determine the unit's dimensions
 
