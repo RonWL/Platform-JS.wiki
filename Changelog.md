@@ -40,7 +40,7 @@ The Following Are Updates Made and will continue to be updated as more functiona
         - Standard Unit Functionality : **Stable**
 
 #####v1.5.1#####
-  > - Expansion Functionality Update
+  > - Rich Media Functionality Update
     - Update Made to the DC Specific Polite Loader / Visibility Handlers
         - Rich Media Functionality : **Pre-Alpha**
         - Standard Unit Functionality : **Stable**
