@@ -38,3 +38,9 @@ The Following Are Updates Made and will continue to be updated as more functiona
     - DC Includes More Listeners than Sizmek (Which have also been accomodated for (Collapse/Expand Start/Finish)
         - Rich Media Functionality : **Pre-Alpha**
         - Standard Unit Functionality : **Stable**
+
+#####v1.5.1#####
+  > - Expansion Functionality Update
+    - Update Made to the DC Specific Polite Loader / Visibility Handlers
+        - Rich Media Functionality : **Pre-Alpha**
+        - Standard Unit Functionality : **Stable**
