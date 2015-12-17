@@ -28,6 +28,13 @@ The Following Are Updates Made and will continue to be updated as more functiona
       - Standard Unit Functionality : **Stable**
 
 #####v1.4.1.2#####
-  > - Expansion Functionality Update - Expanded Panel Positioning Per Direction to Expand entered into Plugin parameters
+  > - Expansion Functionality Update - Expanded Panel Positioning Per Direction to Expand entered into Plugin parameters  
       - Rich Media Functionality : **Pre-Alpha**
       - Standard Unit Functionality : **Stable**
+
+#####v1.5#####
+  > - Expansion Functionality Update
+    - RM Event Listeners including Expansion, Collapse, Background Exits Updated
+    - DC Includes More Listeners than Sizmek (Which have also been accomodated for (Collapse/Expand Start/Finish)
+        - Rich Media Functionality : **Pre-Alpha**
+        - Standard Unit Functionality : **Stable**
