@@ -44,3 +44,10 @@ The Following Are Updates Made and will continue to be updated as more functiona
     - Update Made to the DC Specific Polite Loader / Visibility Handlers
         - Rich Media Functionality : **Pre-Alpha**
         - Standard Unit Functionality : **Stable**
+
+#####v1.6.0#####
+  > - Rich Media Functionality Update
+    - Update Made to the Expandable Functionality
+    - Animation / DC Listeners of User Activity Implemented
+        - Rich Media Functionality : **Alpha**
+        - Standard Unit Functionality : **Stable**
