@@ -51,3 +51,10 @@ The Following Are Updates Made and will continue to be updated as more functiona
     - Animation / DC Listeners of User Activity Implemented
         - Rich Media Functionality : **Alpha**
         - Standard Unit Functionality : **Stable**
+
+#####v1.6.1#####
+  > - Rich Media Functionality Update
+    - Update Made to the Expandable Functionality
+    - Detection of if the Collapsed State of the Expandable Unit has Animation
+        - Rich Media Functionality : **Alpha**
+        - Standard Unit Functionality : **Stable**
