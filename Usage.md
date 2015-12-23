@@ -7,7 +7,8 @@ In the main index file, there will be some variation of the following:
 		$loadPolitely: true,  
 		$expandable: true,  
 		$expandDirection: "down",  
-		$collapsedSize: [300, 250],  
+		$collapsedSize: [300, 250],
+		$collapsedAnimates: true,
 		$expandedSize:	[550, 250],  
 		$collapseImageOrText: "Collapse",  
 		$expandImageOrText: "Expand",
@@ -29,6 +30,8 @@ These Explanations are also commented within the code as well:
 - **$expandDirection** : _String_ : _{"up" , "down" , "left" , "right"}_  **>>**  If the "**_$expandable_**" parameter is set to true, the direction in which the unit expands
 
 - **$collapsedSize** : _Array_ : _{[width , height]}_  **>>**  Size of the collapsed state (and if not _Expandable_ Rich Media, unit itself)
+
+- **$collapsedAnimates** : _Boolean_ : _{true , false}_  **>>**  Whether or not the Collapsed State of the Expandable Unit consists of Animation
 
 - **$expandedSize** : _Array_ : _{[width , height]}_  **>>**  Size of the expanded state of the Rich Media Unit
 
