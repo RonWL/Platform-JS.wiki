@@ -58,3 +58,9 @@ The Following Are Updates Made and will continue to be updated as more functiona
     - Detection of if the Collapsed State of the Expandable Unit has Animation
         - Rich Media Functionality : **Alpha**
         - Standard Unit Functionality : **Stable**
+
+#####v2.0.1 - Aether#####
+  > - Rich Media Development put on Hold
+  > - Standard Update
+      - New Platform Addition (FlashTalking)
+      - Comments / Wiki Reflect Changes
