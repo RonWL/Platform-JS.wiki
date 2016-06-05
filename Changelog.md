@@ -63,4 +63,11 @@ The Following Are Updates Made and will continue to be updated as more functiona
   > - Rich Media Development put on Hold
   > - Standard Update
       - New Platform Addition (FlashTalking)
-      - Comments / Wiki Reflect Changes
+        - Data type
+        - Alternate Click Elements
+      Options Added:
+        - Logger
+        - Border color
+        - Font
+        - 
+      
