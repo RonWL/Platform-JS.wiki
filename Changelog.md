@@ -64,10 +64,9 @@ The Following Are Updates Made and will continue to be updated as more functiona
   > - Standard Update
       - New Platform Addition (FlashTalking)
         - Data type
-        - Alternate Click Elements
-      Options Added:
+        - Alternate Click Elements / Tags
+      - Options Added:
         - Logger
         - Border color
         - Font
-        - 
       
