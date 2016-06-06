@@ -4,13 +4,13 @@ In the main index file, there will be some variation of the following:
 	$(document).dispatch({	
 		$platform:"SK", 
 		$dataType: "Dynamic",
-		$dynElms: ["end-1", "fb-copy", "hammer-img"],
-		$dynVars: ["end_tagline", "fb_copy", "dance_img"],
+		$dynElms: ["elm_1", "elm_2", "elm_3"],
+		$dynVars: ["var_1", "var_2", "var_3"],
 		$altTags: 0,
 		$ctElms: [],
 		$size:	[300, 250],
 		$borderColor: "#000",
-		$font: "'PT Sans', sans-serif",
+		$font: "'Arial', sans-serif",
 		$testing: true
 	});
 </script>  
