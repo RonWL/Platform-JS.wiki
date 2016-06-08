@@ -69,4 +69,7 @@ The Following Are Updates Made and will continue to be updated as more functiona
         - Logger
         - Border color
         - Font
-      
+
+#####v2.1.0 - Apollo#####
+  > - Standard Update
+      - Adding functionality to choose, if any, version of the external animation engine Greensock to load      
