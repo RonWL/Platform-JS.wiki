@@ -2,7 +2,8 @@ In the main index file, there will be some variation of the following:
 ```
 <script>  
 	$(document).dispatch({	
-		$platform:"SK", 
+		$platform:"SK",
+		$loadGS: 1, 
 		$dataType: "Dynamic",
 		$dynElms: ["elm_1", "elm_2", "elm_3"],
 		$dynVars: ["var_1", "var_2", "var_3"],
@@ -18,6 +19,8 @@ In the main index file, there will be some variation of the following:
 These Explanations are also commented within the code as well:
 
 - **$platform** : _String_ : _{ "DC" , "SK" , "FT" }_  **>>**  Refers to the 3rd party ad server the units are being uploaded into. For now, these are coded to accept "DC" for DoubeClick, "SK" for Sizmek/MediaMind and "FT" for FlashTalking
+
+- **$loadGS** : _Integer_ : _{ 0 }_  **>>**  Option to Load External Animation Library or Not (Greensock {0 - None, 1 - "Lite", or 2 - "Max"}).  If None Chosen, will default to not loading the Tweening Engine.
 
 - **$dataType** : _String_ : _{ "Static" , "Dynamic" }_  **>>**  Select If the Unit is Fed Data or Static (Dynamic ONLY Supported using FlashTalking)
 
