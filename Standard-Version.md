@@ -12,6 +12,8 @@ In the main index file, there will be some variation of the following:
 		$size:	[300, 250],
 		$borderColor: "#000",
 		$font: "'Arial', sans-serif",
+                $replay: false,
+		$replayVars: ["#000", "20px", "topRight"],
 		$testing: true
 	});
 </script>  
@@ -37,6 +39,10 @@ These Explanations are also commented within the code as well:
 - **$borderColor** : _String_ : _{ "#000" }_  **>>**  The border color of the unit (If None Given in Options, will Default to Black
 
 - **$font** : _String_ : _{ "'Arial', sans-serif" }_  **>>**  The font included within the Unit (Especially Needed if Dynamic(Instant) Unit - Will Default to Arial.
+
+- **$replay** : _Boolean_ : _{ true , false }_  **>>**  Does the Unit have "Replay" Functionality
+
+- **$replayVars** : _Array_ : _{ ["#000", "20px", "topRight"] }_  **>>**  If the Unit Has a replay Button, Vars for Button (Array of [{hexcolor}, {size}, {position: "topLeft", "topRight", "bottomLeft", or "bottomRight"}])
 
 - **$testing** : _Boolean_ : _{ true , false }_  **>>**  Sets a Logger for When Testing Edits / Updates to Plugin And / Or Unit Code
 
