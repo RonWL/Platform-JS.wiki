@@ -45,3 +45,6 @@ These Explanations are also commented within the code as well:
 - **$replayVars** : _Array_ : _{ ["#000", "20px", "topRight"] }_  **>>**  If the Unit Has a replay Button, Vars for Button (Array of [{hexcolor}, {size}, {position: "topLeft", "topRight", "bottomLeft", or "bottomRight"}])
 
 - **$testing** : _Boolean_ : _{ true , false }_  **>>**  Sets a Logger for When Testing Edits / Updates to Plugin And / Or Unit Code 
+
+
+**NOTE** Within the HTML main file, the custom code blocks are nested within the "unit-container" tag.  This tag is only to be used if there is/are elements that take precedent over the clicktag (e.g. replay buttons, disclaimer overlays, etc.)
