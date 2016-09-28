@@ -3,13 +3,14 @@ Within the "scripts.js" file, the only function to begin any animation is that o
 The "script.js" file's main purpose, is to handle animation, and/or any CUSTOM events,(e.g. rollovers, etc.), as the the click tags are handled within the "platform.js" file as well.
 
 Also note the following:
-
-`$(document).dispatch.show_replay();`
-`function reset_unit() {`
-	`console.log("Resetting Unit...");`
-	`TweenMax.delayedCall(1, init_animation);`
-`}`
-
+...
+$(document).dispatch.show_replay();
+function reset_unit() 
+{
+	console.log("Resetting Unit...");
+	TweenMax.delayedCall(1, init_animation);
+}
+...
 These are only needed if the unit possesses replay functionality. 
  
 The first method calls the "show_replay" method that is located within the platform.js file.
