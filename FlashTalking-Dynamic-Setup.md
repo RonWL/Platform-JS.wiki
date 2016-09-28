@@ -1,3 +1,7 @@
+Here is a sample setup of the index.html file when a dynamic unit is set to be uploaded into FlashTalking.
+
+Within the `<head />` tag, note there is a repository of external JS files of "EbloadJS" and "EnablerJS".  These are not needed, and if desired, can be deleted/commented out.
+
 ```
 $(document).dispatch({	
 	$platform:"FT", 
