@@ -13,3 +13,6 @@ $(document).dispatch({
     $replay: false,
     $testing: true
 });
+
+```
+Within this setup, note that this is a static unit.  This is because at the moment, the only platforms that this plugin supports dynamic capability is FlashTalking.
