@@ -22,9 +22,9 @@ These Explanations are also commented within the code as well:
 
 - **$platform** : _String_ : _{ "DC" , "SK" , "FT" , "" }_  **>>**  Refers to the 3rd party ad server the units are being uploaded into. For now, these are coded to accept "DC" for DoubeClick, "SK" for Sizmek/MediaMind and "FT" for FlashTalking, or "" for no platform
 
-- **$loadGS** : _Integer_ : _{ 0 }_  **>>**  Option to Load External Animation Library or Not (Greensock {0 - None, 1 - "Lite", or 2 - "Max"}).  If None Chosen, will default to not loading the Tweening Engine.
+- **$loadGS** : _Integer_ : _{ 0 }_  **>>**  Option to Load External Animation Library or Not (Greensock Tweening Engine {0 - None, 1 - "Lite", or 2 - "Max"}).  If None Chosen, will default to not loading the Tweening Engine.
 
-- **$dataType** : _String_ : _{ "Static" , "Dynamic" }_  **>>**  Select If the Unit is Fed Data or Static (Dynamic ONLY Supported using FlashTalking)
+- **$dataType** : _String_ : _{ "Static" , "Dynamic" }_  **>>**  Select "Dynamic" if the Unit Loads data (images/text), or Static if all assets are built within. (Dynamic ONLY Supported using FlashTalking)
 
 - **$dynElms** : _Array_ : _{ ["elm1" , "elm2" , ...] }_  **>>**  If the Unit Will be Dynamic, This array will hold the elements to be Registered with the variables in the Manifest.js file (Flash Talking).  **NOTE** Elements are entered without hashes.
 
@@ -44,9 +44,4 @@ These Explanations are also commented within the code as well:
 
 - **$replayVars** : _Array_ : _{ ["#000", "20px", "topRight"] }_  **>>**  If the Unit Has a replay Button, Vars for Button (Array of [{hexcolor}, {size}, {position: "topLeft", "topRight", "bottomLeft", or "bottomRight"}])
 
-- **$testing** : _Boolean_ : _{ true , false }_  **>>**  Sets a Logger for When Testing Edits / Updates to Plugin And / Or Unit Code
-
-
-Also note, that within the "scripts.js" file, the only function to begin any animation is that of the "init_animation", since it is called from within the "platform.js" file.
-
-The "script.js" file's main purpose, is to handle animation, and/or any CUSTOM events,(e.g. rollovers, etc.), as the the click tags are handled within the "platform.js" file as well. 
+- **$testing** : _Boolean_ : _{ true , false }_  **>>**  Sets a Logger for When Testing Edits / Updates to Plugin And / Or Unit Code 
