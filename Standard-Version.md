@@ -9,6 +9,7 @@ In the main index file, there will be some variation of the following:
 		$dynVars: ["var_1", "var_2", "var_3"],
 		$altTags: 0,
 		$ctElms: [],
+                $defClickTag: "",
 		$size:	[300, 250],
 		$borderColor: "#000",
 		$font: "'Arial', sans-serif",
@@ -33,6 +34,8 @@ These Explanations are also commented within the code as well:
 - **$altTags** : _Integer_ : _{ 0 }_  **>>**  How Many Clicktags will be used within the Unit (Other than the Default Click Thru).  If None, are provided, will default to 0 (Flash Talking). 
 
 - **$ctElms** : _Array_ : _{ [width , height] }_  **>>**  This Array holds Elements that will Possess a Click Tag.  Only Needed if the "$altTags" Option is Greater than 0 (Flash Talking).
+
+- **$defClickTag** : _String_ : _{ url }_  **>>**  This is put in place in the event the developer wants to assign a dynamic clicktag. (Flash Talking).
 
 - **$size** : _Array_ : _{ [width , height] }_  **>>**  Size of the Standard Unit
 
