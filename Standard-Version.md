@@ -13,7 +13,7 @@ In the main index file, there will be some variation of the following:
 		$size:	[300, 250],
 		$borderColor: "#000",
 		$font: "'Arial', sans-serif",
-                $replay: false,
+        $replay: false,
 		$replayVars: ["#000", "20px", "topRight"],
 		$testing: true
 	});
