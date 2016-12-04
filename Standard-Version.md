@@ -9,7 +9,7 @@ In the main index file, there will be some variation of the following:
 		$dynVars: ["var_1", "var_2", "var_3"],
 		$altTags: 0,
 		$ctElms: [],
-      $defClickTag: "",
+        $defClickTag: "",
 		$size:	[300, 250],
 		$borderColor: "#000",
 		$font: "'Arial', sans-serif",
