@@ -35,7 +35,7 @@ These Explanations are also commented within the code as well:
 
 - **$ctElms** : _Array_ : _{ [width , height] }_  **>>**  This Array holds Elements that will Possess a Click Tag.  Only Needed if the "$altTags" Option is Greater than 0 (Flash Talking).
 
-- **$defClickTag** : _String_ : _{ url }_  **>>**  This is put in place in the event the developer wants to assign a dynamic clicktag. (Flash Talking).
+- **$defClickTag** : _String_ : _{ url }_  **>>**  This is put in place in the event the developer wants to assign a default clicktag. (Flash Talking).
 
 - **$size** : _Array_ : _{ [width , height] }_  **>>**  Size of the Standard Unit
 
