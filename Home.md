@@ -2,7 +2,7 @@
 ### Ad Template including Platform scripts dispatch / removal
 
 #### Overview
-This plugin was created in order to streamline the process of building standard compliant digital units, while giving developers involved in  advertising, the ability to customize the units.
+This plugin was created in order to streamline the process of building iAB compliant standard and rich media digital units, while giving developers involved in  advertising, the ability to customize the units.
 
 Seeing as how campaign units may have different specs(but the same creative), depending on client / third-party server, this plugin takes some of the hassle out of the equation.
 
