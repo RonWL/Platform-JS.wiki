@@ -11,7 +11,7 @@ $(document).dispatch({
     $borderColor: "#000",
     $font: "'Arial', sans-serif",
     $replay: false,
-    $testing: true
+    $testing: false
 });
 
 ```
