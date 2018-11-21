@@ -4,32 +4,14 @@ Within the `<head />` tag, note there is a repository of external JS files of "E
 
 ```
 $(document).dispatch({	
-    //	Options are at the moment "DC" -> DoubleClick , "SK" -> Sizmek , "FT" -> FlashTalking , "" -> None		
     $platform:"DC",
-
-    //	If Platform is Doubleclick, Options are at the moment true -> Unit IS Going through DC Studio, false -> Unit Not DC Studio Unit	
     $isDCS:false,
-
-    //	Option to Load External Animation Library or Not (Greensock {0 - None, 1 - "Max", or 2 - "Lite"}).  If None Chosen, will default to not loading the Tweening Engine.
-    //	The loaded URI is the CDN endpoint to the latest version of GS.
     $loadGS: 1,
-
-    //	Select If the Unit is Dynamic or Static (Now ONLY Supports FlashTalking)
     $dataType: "Static",
-
-    //	Select If the Unit Standard Display or Rich Media Unit ({ST - Standard, RM - Rich Media}) (Now ONLY Supports FlashTalking)
     $unitType: "ST",
-
-    //	Size ([Width, Height]) of the collapsed state of the unit *If Not Rich, this is consists of the dimensions of the unit*
     $size: [640, 960],
-
-    //	The border color of the unit (If None Given in Options, will Default to Black
     $borderColor: "#000",
-
-    //	The font included within the Unit (Especially Needed if Dynamic(Instant) Unit
     $font: "'Arial', sans-serif",
-
-    //	Does the Unit have "Replay" Functionality
     $replay: false
 });
 ```
