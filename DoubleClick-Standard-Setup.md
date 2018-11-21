@@ -34,3 +34,5 @@ $(document).dispatch({
 });
 ```
 Within this setup, note that this is a static unit.  This is because at the moment, the only platforms that this plugin supports dynamic capability is FlashTalking.
+
+**This and the DC Rich Media Setup require the use of the hard-coded "clicktag" tag already located in the head of the index file**
