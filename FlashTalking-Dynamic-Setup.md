@@ -8,7 +8,7 @@ $(document).dispatch({
 	$loadGS: 1,
 	$dataType: "Dynamic",
 	$dynElms: ["frame_1_bg", "frame_1_mask", "copy1_line1", "copy1_line2", "copy2_line1", "copy2_line2", "ctaCopy", "logo_img"],
-	$dynVars: ["**frame_1_bg**", "frame_1_mask", "**copy1_line1**", "copy1_line2", "copy2_line1", "copy2_line2", "cta_copy", "logo_img"],
+	$dynVars: ["frame_1_bg", "frame_1_mask", "copy1_line1", "copy1_line2", "copy2_line1", "copy2_line2", "cta_copy", "logo_img"],
 	$altTags: 0,
 	$ctElms: [],
 	$defClickTag: "",
@@ -40,17 +40,18 @@ FT.manifest({
 	"instantAds":[
 		/* Each JSON entry must have the following format for each of the dynamic values
 		{
-			"name" : "**frame_1_bg**", 
+			"name" : "frame_1_bg", 
 			"type" : "image", 
 			"default" : "images/frameOneBg.jpg"
 		},
                 {
-			"name" : "**copy1_line1**", 
+			"name" : "copy1_line1", 
 			"type" : "text", 
 			"default" : "Default Copy 1 Line 1 Text"
 		},*/
 	]
 });
 ```
+With the platform.js tool, the developer builds the unit normally; Within the manifest.js file and plugin options, lists the dynamic elements, and the tool will prepare the unit for dynamic injection - no custom coding needed.
 
 **NOTE Remember that if the unit has replay functionality, the methods mentioned on the scripts page of this WIKI, need to be included.**
