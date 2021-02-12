@@ -2,7 +2,7 @@ Here is a sample setup of the index.html file when the unit is set to be uploade
 
 Within the `<head />` tag, note there is a repository of external JS files of "EbloadJS" and "EnablerJS".
 
-*Note* Per recent updates from DoubleClick, the Enabler.js will automatically let the platform know that this is in fact a Rich Media unit, and is no longer needed for those which are standard.
+**NOTE: Per recent updates from DoubleClick, the Enabler.js will automatically let the platform know that this is in fact a Rich Media unit, and is no longer needed for those which are standard.**
 
 ```
 $(document).dispatch({	
